@@ -1,1 +1,0 @@
-[StarCore](https://www.starcore.tv/)
