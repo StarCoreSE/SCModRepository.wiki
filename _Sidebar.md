@@ -1,7 +1,7 @@
 # **Contents**
 * **[[Home]]**
-* **[[Features]]**
-* **[[Resources]]**
+* **[[Rules]]**
+* **[[Tables]]**
 * **[[FAQ]]**
 
 ## **Setup**
