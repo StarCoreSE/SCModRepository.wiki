@@ -1,1 +1,1 @@
-[www](https://www.starcore.tv/)
+[StarCore](https://www.starcore.tv/)
