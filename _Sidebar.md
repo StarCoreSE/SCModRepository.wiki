@@ -12,7 +12,7 @@
 * **[[Advanced Map Configuration]]**
     * [[Full list of predefined perspectives]]
 
-## **Developers**
+## **Modding**
 * **[[Contribution Guide]]**
 * **[[Environment Setup]]**
 
