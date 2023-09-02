@@ -1,16 +1,17 @@
 # **Contents**
 * **[[Home]]**
 * **[[Rules]]**
+* **[[Script Rules]]**
 * **[[Tables]]**
 * **[[FAQ]]**
 
 ## **Setup**
 * **[[Guides]]**
-    * [[Boosting areas on Dynmap]]
+    * [[Utility Blocks]]
 
-## Advanced Configuration
-* **[[Advanced Map Configuration]]**
-    * [[Full list of predefined perspectives]]
+## Season 4
+* **[[test]]**
+    * [[test]]
 
 ## **Modding**
 * **[[Contribution Guide]]**
