@@ -6,6 +6,7 @@
 ## **Setup**
 * **[[Modpack/Workshop World]]**
 * **[[Important Keybindings]]**
+* **[[Client Plugins]]**
 * **[[Guides]]**
     * [[WeaponCore Usage]]
     * [[Utility Blocks]]
