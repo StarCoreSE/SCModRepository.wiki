@@ -1,5 +1,6 @@
 # **Contents**
 * **[[Home]]**
+* **[[New Player Quickstart Speedrun Any% Guide]]**
 * **[Rules](https://www.starcore.tv/rules)**
 * **[Script Rules](https://www.starcore.tv/rules/script-rules)**
 * **[[Tables]]**
