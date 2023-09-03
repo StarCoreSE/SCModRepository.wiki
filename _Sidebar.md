@@ -9,6 +9,7 @@
 * **[[Modpack/Workshop World]]**
 * **[[Important Keybindings]]**
 * **[[Guides]]**
+    * [[WeaponCore Usage]]
     * [[Utility Blocks]]
 
 ## **Modding**
