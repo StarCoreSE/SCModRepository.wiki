@@ -6,7 +6,7 @@
 * **[[FAQ]]**
 
 ## **Setup**
-* **[[Modpack/Workshop World]]
+* **[[Modpack/Workshop World]]**
 * **[[Guides]]**
     * [[Utility Blocks]]
 
