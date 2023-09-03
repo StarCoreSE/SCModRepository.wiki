@@ -7,6 +7,7 @@
 
 ## **Setup**
 * **[[Modpack/Workshop World]]**
+* **[[Important Keybindings]]**
 * **[[Guides]]**
     * [[Utility Blocks]]
 
