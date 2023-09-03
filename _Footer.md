@@ -1,1 +1,1 @@
-[Home](https://github.com/StarCoreSE/SCModRepository/wiki)
+-
