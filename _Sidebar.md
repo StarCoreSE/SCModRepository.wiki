@@ -1,9 +1,6 @@
 # **Contents**
 * **[[Home]]**
 * **[[New Player Quickstart]]**
-* **[Rules](https://www.starcore.tv/rules)**
-* **[Script Rules](https://www.starcore.tv/rules/script-rules)**
-* **[[Tables]]**
 * **[[FAQ]]**
 
 ## **Setup**
@@ -12,6 +9,11 @@
 * **[[Guides]]**
     * [[WeaponCore Usage]]
     * [[Utility Blocks]]
+
+## **Other Links**
+* **[Rules](https://www.starcore.tv/rules)**
+* **[Script Rules](https://www.starcore.tv/rules/script-rules)**
+* **[[Tables]]**
 
 ## **Modding**
 * **[[Contribution Guide]]**
