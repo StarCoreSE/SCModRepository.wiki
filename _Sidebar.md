@@ -6,12 +6,9 @@
 * **[[FAQ]]**
 
 ## **Setup**
+* **[[Modpack/Workshop World]]
 * **[[Guides]]**
     * [[Utility Blocks]]
-
-## Season 4
-* **[[test]]**
-    * [[test]]
 
 ## **Modding**
 * **[[Contribution Guide]]**
