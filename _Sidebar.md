@@ -1,7 +1,7 @@
 # **Contents**
 * **[[Home]]**
-* **[[Rules]]**
-* **[[Script Rules]]**
+* **[Rules](https://www.starcore.tv/rules)**
+* **[Script Rules](https://www.starcore.tv/rules/script-rules)**
 * **[[Tables]]**
 * **[[FAQ]]**
 
