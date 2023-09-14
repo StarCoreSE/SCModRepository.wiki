@@ -1,4 +1,4 @@
-# **Contents**
+# **Main**
 * **[[Home]]**
 * **[[New Player Quickstart]]**
 * **[[FAQ]]**
