@@ -8,7 +8,7 @@
 * **[[Important Keybindings]]**
 * **[[Important Commands]]**
 * **[[Client Plugins]]**
-* **[[Guides]]**
+* **[[Season 4]]**
     * [[WeaponCore Usage]]
     * [[Utility Blocks]]
     * [[Season 4 Build Guide]]
