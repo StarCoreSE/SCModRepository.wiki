@@ -7,7 +7,7 @@
 * **[[Modpack/Workshop World]]**
 * **[[Important Keybindings]]**
 * **[[Important Commands]]**
-* **[[Client Plugins]]**
+* **[[Settings/Client Plugins]]**
 * **[[Season 4]]**
     * [[WeaponCore Usage]]
     * [[New Blocks]]
