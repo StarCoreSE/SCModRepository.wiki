@@ -10,7 +10,7 @@
 * **[[Client Plugins]]**
 * **[[Season 4]]**
     * [[WeaponCore Usage]]
-    * [[Utility Blocks]]
+    * [[New Blocks]]
     * [[Season 4 Build Guide]]
 
 ## **Other Links**
