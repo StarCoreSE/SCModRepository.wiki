@@ -5,8 +5,8 @@
 Ship cores (SpecCores) are a conversion of the BattlePoints system into a block. It works the same way, but attributes of ships are set in-game by the core instead of just adding up points. This allows for cool stuff.
 
 
-## **Light Cores**
+### **Light Cores**
 
-## **Medium Cores**
+### **Medium Cores**
 
-## **Heavy Cores**
+### **Heavy Cores**
