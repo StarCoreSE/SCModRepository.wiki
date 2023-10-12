@@ -31,4 +31,6 @@
 
 ``/hlclear`` : Removes Active Highlight
 
+``/hldamage`` : Highlights All Non-Functional Blocks
+
 ``/hldebug``: Toggles Debug Mode
