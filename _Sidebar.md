@@ -10,7 +10,6 @@
 * **[[Settings/Client Plugins]]**
 * **[[Season 4]]**
     * [[WeaponCore Usage]]
-    * [[New Blocks]]
 
 
 ## **Other Links**
