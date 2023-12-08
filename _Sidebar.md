@@ -11,7 +11,7 @@
 * **[[Season 4]]**
     * [[WeaponCore Usage]]
     * [[New Blocks]]
-    * [[Season 4 Build Guide]]
+
 
 ## **Other Links**
 * **[Rules](https://www.starcore.tv/rules)**
