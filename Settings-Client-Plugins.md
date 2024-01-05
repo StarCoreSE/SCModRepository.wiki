@@ -1,2 +1,19 @@
 Thanks to quirks with DirectX it is objectively worse to have higher graphics settings. Set everything to medium.
 ![image](https://github.com/StarCoreSE/SCModRepository/assets/51190031/a3674160-f5f2-4fe3-ab2e-87eb16f77c5e)
+
+
+***
+
+You should get [Plugin Loader Launcher](https://github.com/sepluginloader/SpaceEngineersLauncher). It allows you to add incredibly useful tweaks that fix a lot of Keen's jank.
+
+
+Recommended plugins:
+- Build Freedom
+- No Forced Camera Zoom
+- **Performance Improvements** (Huge)
+- Scrollable FOV
+- Instant Exit
+
+
+Recommended PluginLoader Mods:
+- MultiplayerPredictionSwitcher
