@@ -16,4 +16,9 @@
 
 ***
 
-`SHIFT + F2
+`SHIFT + F2` Open [Infodoc](https://docs.google.com/document/d/1XR2VdfeDoWqNARjCFNCiQLdTx5UxEPOpgEdyHQgfQWQ/)
+
+`SHIFT + F3` Open [Important Commands](https://docs.google.com/document/d/1XR2VdfeDoWqNARjCFNCiQLdTx5UxEPOpgEdyHQgfQWQ/)
+
+`CTRL + F2` Open [Issue Form](https://docs.google.com/forms/d/e/1FAIpQLSev5nBSZ3oaQWLFYE3HG0N5F_x1gJUDPblx13vi-E0SA-P18Q)
+
