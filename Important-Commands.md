@@ -1,6 +1,9 @@
 **PickMe Revengeance**
+
 [Everyone should be on the NEU team]
+
 ``/setup`` Set up a PickMe™
+
 ``/auto`` Start the PickMe™ 
 
 
