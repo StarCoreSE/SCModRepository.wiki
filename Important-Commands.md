@@ -1,3 +1,6 @@
+**MultiplayerPredictionSwitcher**
+``/toggleprediction`` toggle ON/OFF client prediction. Default off. You [probably shouldn't turn it on.](https://steamcommunity.com/sharedfiles/filedetails/?id=3032417765)
+
 **SCPracticeAI**
 
 ``/spawntarget`` spawn a test grid to shoot (SCPracticeAI)
