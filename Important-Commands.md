@@ -1,3 +1,9 @@
+**PickMe Revengeance**
+[Everyone should be on the NEU team]
+``/setup`` Set up a PickMe™
+``/auto`` Start the PickMe™ 
+
+
 **MultiplayerPredictionSwitcher**
 
 ``/toggleprediction`` toggle ON/OFF client prediction. Default off. You [probably shouldn't turn it on.](https://steamcommunity.com/sharedfiles/filedetails/?id=3032417765)
@@ -38,3 +44,13 @@
 ``/hldamage`` : Highlights All Non-Functional Blocks
 
 ``/hldebug``: Toggles Debug Mode
+
+**Misc. Commands**
+``/start`` to start the match
+``/wc`` to view weaponcore options
+``/ds`` to view shield options
+``!claim`` to properly transfer ownership of a grid. Please use it. 
+``!restart 0 false`` To restart the server.
+To see the current uptime of the server use ``!uptime``
+To see a list of all available commands use ``!longhelp``
+
