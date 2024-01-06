@@ -50,10 +50,16 @@
 
 **Misc. Commands**
 ``/start`` to start the match
+
 ``/wc`` to view weaponcore options
+
 ``/ds`` to view shield options
+
 ``!claim`` to properly transfer ownership of a grid. Please use it. 
+
 ``!restart 0 false`` To restart the server.
+
 To see the current uptime of the server use ``!uptime``
+
 To see a list of all available commands use ``!longhelp``
 
