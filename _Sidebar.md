@@ -18,6 +18,6 @@
 ## **Modding**
 * **[[Contribution Guide]]**
 * **[[Environment Setup]]**
-* **[[Blender/SEUT Setup]]
+* **[[Blender/SEUT Setup]]**
 
 
