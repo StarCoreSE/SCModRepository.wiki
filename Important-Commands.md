@@ -1,4 +1,5 @@
 **WCRadar**
+
 ``/radar hide`` toggle off the HUD radar (lines from your ship, boxes around targets) 
 
 
