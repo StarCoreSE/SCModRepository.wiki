@@ -1,3 +1,7 @@
+**WCRadar**
+``/radar hide`` toggle off the HUD radar (lines from your ship, boxes around targets) 
+
+
 **PickMe Revengeance**
 
 [Everyone should be on the NEU team]
