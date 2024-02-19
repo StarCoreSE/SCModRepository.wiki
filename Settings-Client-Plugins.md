@@ -9,6 +9,7 @@ You should get [Plugin Loader Launcher](https://github.com/sepluginloader/SpaceE
 
 
 Recommended plugins:
+- Skip Intro
 - Build Freedom
 - No Forced Camera Zoom
 - **Performance Improvements** (Huge)
