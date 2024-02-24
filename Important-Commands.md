@@ -1,3 +1,10 @@
+**SCCoordWriter**
+
+``/coordwriter stop`` - begin recording coordinates of grids
+
+``/coordwriter start`` - start
+
+
 **WCRadar**
 
 ``/radar hide`` toggle off the HUD radar (lines from your ship, boxes around targets) 
