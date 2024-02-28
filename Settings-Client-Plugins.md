@@ -16,6 +16,10 @@ Recommended plugins:
 - Scrollable FOV
 - Instant Exit
 
+NOT recommended plugins
+- SlowMo - breaks particles
+- Accelerometer - spams log with nullreferenceexception
+
 
 Recommended PluginLoader Mods:
 - MultiplayerPredictionSwitcher
