@@ -1,6 +1,6 @@
 **Modular Assemblies**
-``!md help`` 
-- show all commands
+
+``!md help`` - show all commands
 
 **SCCoordWriter**
 
