@@ -1,3 +1,6 @@
+**Modular Assemblies**
+``!md help`` - show all commands
+
 **SCCoordWriter**
 
 ``/coordwriter stop`` - begin recording coordinates of grids
