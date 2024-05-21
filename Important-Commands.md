@@ -1,3 +1,7 @@
+**AdvancedBlockSwapper**
+
+``/bs Subtype1 Subtype2`` - swap Subtype1 block with Subtype2
+
 **Modular Assemblies**
 
 ``!md help`` - show all commands
