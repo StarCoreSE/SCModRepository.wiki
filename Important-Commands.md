@@ -6,11 +6,11 @@
 
 ``!md help`` - show all commands
 
-**SCCoordWriter**
+**SETacView**
 
-``/coordwriter stop`` - begin recording coordinates of grids
+``/coordwriter start`` - begin recording coordinates of grids
 
-``/coordwriter start`` - start
+``/coordwriter stop`` - start
 
 
 **WCRadar**
