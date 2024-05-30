@@ -68,9 +68,17 @@
 
 ``/hldebug``: Toggles Debug Mode
 
-**Misc. Commands**
+**Match Commands**
 
-``/start`` to start the match
+``/st start``
+
+``/st stop``
+
+``/st shields``
+
+``/st help``
+
+**Misc Commands**
 
 ``/wc`` to view weaponcore options
 
