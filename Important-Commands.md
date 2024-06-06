@@ -1,3 +1,18 @@
+**Standalone Universal GameMode Architecture (SUGMA)™**
+
+``/st start`` - start the match
+
+``/st end`` - end the match and select a winner
+
+``/st giveup`` - concede
+
+``/st setmatchtime``
+
+``/st setwintime``
+
+``/st setdelay``
+
+
 **AdvancedBlockSwapper**
 
 ``/bs Subtype1 Subtype2`` - swap Subtype1 block with Subtype2
@@ -68,15 +83,6 @@
 
 ``/hldebug``: Toggles Debug Mode
 
-**Match Commands**
-
-``/st start``
-
-``/st stop``
-
-``/st shields``
-
-``/st help``
 
 **Misc Commands**
 
