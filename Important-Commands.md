@@ -1,16 +1,16 @@
 **Standalone Universal GameMode Architecture (SUGMA)™**
 
-``/st start`` - start the match
+``/sc start`` - start the match
 
-``/st end`` - end the match and select a winner
+``/sc end`` - end the match and select a winner
 
-``/st giveup`` - concede
+``/sc giveup`` - concede
 
-``/st setmatchtime``
+``/sc setmatchtime``
 
-``/st setwintime``
+``/sc setwintime``
 
-``/st setdelay``
+``/sc setdelay``
 
 
 **AdvancedBlockSwapper**
