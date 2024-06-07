@@ -4,14 +4,6 @@
 
 ``/sc end`` - end the match and select a winner
 
-``/sc giveup`` - concede
-
-``/sc setmatchtime``
-
-``/sc setwintime``
-
-``/sc setdelay``
-
 
 **AdvancedBlockSwapper**
 
