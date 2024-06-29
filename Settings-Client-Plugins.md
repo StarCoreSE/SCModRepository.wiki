@@ -8,18 +8,20 @@ Thanks to quirks with DirectX it is objectively worse to have higher graphics se
 You should get [Plugin Loader Launcher](https://github.com/sepluginloader/SpaceEngineersLauncher). It allows you to add incredibly useful tweaks that fix a lot of Keen's jank.
 
 
-Recommended plugins:
-- Skip Intro
+ESSENTIAL Recommended plugins:
+- Skip Intro (or -skipintro in
 - Build Freedom
 - No Forced Camera Zoom
 - **Performance Improvements** (Huge)
 - Scrollable FOV
 - Instant Exit
 
-NOT recommended plugins
-- SlowMo - breaks particles
-- Accelerometer - spams log with nullreferenceexception
-
 
 Recommended PluginLoader Mods:
 - MultiplayerPredictionSwitcher
+- BlockCulling
+
+NOT recommended plugins
+- SlowMo - breaks particles
+- Accelerometer - spams log with nullreferenceexception
+- toolbar saver - does weird things to blueprints that causes crashes
