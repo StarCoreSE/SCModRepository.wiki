@@ -19,7 +19,7 @@ ESSENTIAL Recommended plugins:
 
 Recommended PluginLoader Mods:
 - MultiplayerPredictionSwitcher
-- BlockCulling
+- BlockCulling (YMMV)
 
 NOT recommended plugins
 - SlowMo - breaks particles
