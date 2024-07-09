@@ -9,7 +9,7 @@ You should get [Plugin Loader Launcher](https://github.com/sepluginloader/SpaceE
 
 
 ESSENTIAL Recommended plugins:
-- Skip Intro (or -skipintro in
+- Skip Intro (or -skipintro in steam launch options)
 - Build Freedom
 - No Forced Camera Zoom
 - **Performance Improvements** (Huge)
@@ -20,6 +20,7 @@ ESSENTIAL Recommended plugins:
 Recommended PluginLoader Mods:
 - MultiplayerPredictionSwitcher
 - BlockCulling (YMMV)
+- Flight Vector
 
 NOT recommended plugins
 - SlowMo - breaks particles
