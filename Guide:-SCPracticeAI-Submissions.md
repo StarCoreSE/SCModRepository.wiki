@@ -4,42 +4,46 @@
 
 <img src="https://github.com/user-attachments/assets/960e7d1d-9b28-4bc0-a0a7-385d859cdf5a" alt="image" width="500">
 
-2. Grab a StarCore ship (preferrably <=8750 Battle Points) that you want to submit to the pool
+2. Grab a StarCore ship (preferably <=8750 Battle Points) that you want to submit to the pool.
 
 3. Use your spectator camera to cut out a 2x1 area that's well protected. 
 
-4. Paste the BasicAI blueprint inside of it.  **MAKE SURE IT'S FACING FORWARD**
+4. Paste the BasicAI blueprint inside of it. **MAKE SURE IT'S FACING FORWARD**
 
-![image](https://github.com/user-attachments/assets/197de5f2-3ec2-4e74-85f7-c6f5453d3fe1)
+<img src="https://github.com/user-attachments/assets/197de5f2-3ec2-4e74-85f7-c6f5453d3fe1" alt="image" width="500">
 
 5. Go into your ship's terminal and set the range on the AI Offensive block to something reasonable. Close range for brawling ships, long range for sniping ships, etc.
 
-![image](https://github.com/user-attachments/assets/ea8162b8-7247-4907-b1a2-2fab392fcf1a)
+<img src="https://github.com/user-attachments/assets/ea8162b8-7247-4907-b1a2-2fab392fcf1a" alt="image" width="500">
 
-6. Name the grid something useful and short, such as [name][points]AI
+6. Name the grid something useful and short, such as [name][points]AI.
 
-![image](https://github.com/user-attachments/assets/2cd084c4-fa9d-489a-a13e-a9f90da3ce0b)
+<img src="https://github.com/user-attachments/assets/2cd084c4-fa9d-489a-a13e-a9f90da3ce0b" alt="image" width="500">
 
-6. `CTRL + C` your grid to copy it into your clipboard
+7. `CTRL + C` your grid to copy it into your clipboard.
 
-7. Press `F11`
+8. Press `F11`.
 
-8. click "Export clipboard to file"
+9. Click "Export clipboard to file".
 
-9. Navigate to `%APPDATA%/SpaceEngineers/Export`
+![image](https://github.com/user-attachments/assets/8a9889f0-f05b-4be4-a2c5-750cba28ce1e)
 
-10. Grab the .sbc file that generates
+10. Navigate to `%APPDATA%/SpaceEngineers/Export`.
 
-11. Post it in the 
+![image](https://github.com/user-attachments/assets/e936866f-c519-428c-a7a1-f3ca87f83d20)
+
+11. Grab the .sbc file that generates.
+
+12. Post it in the discord's Prefab Submission thread under sc-mod-dev-2024.
 
 ***
 
 ### Advanced
 
-The above guide only uses the AI Flight and the AI Offensive block from Keen's Automatons Update, it can only point the grid and move it and lock on with WeaponCore weapons. Note the limitations that WeaponCore has with these.
+The above guide only uses the AI Flight and the AI Offensive block from Keen's Automatons Update; it can only point the grid and move it and lock on with WeaponCore weapons. Note the limitations that WeaponCore has with these.
 
-https://github.com/Ash-LikeSnow/WeaponCore/wiki/Automaton-Update-Key-Notes
+[WeaponCore Automaton Update Key Notes](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Automaton-Update-Key-Notes)
 
-If you want your AI ship to do something fancy like activate an afterburner, use a blink drive, etc. you'll need to use some combination of Timer Blocks or Event Controllers.
+If you want your AI ship to do something fancy like activate an afterburner, use a blink drive, etc., you'll need to use some combination of Timer Blocks or Event Controllers.
 
-https://spaceengineers.wiki.gg/wiki/Automaton 
+[Automaton Wiki](https://spaceengineers.wiki.gg/wiki/Automaton)
