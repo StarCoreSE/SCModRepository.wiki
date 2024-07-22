@@ -19,5 +19,6 @@
 * **[[Contribution Guide]]**
 * **[[Environment Setup]]**
 * **[[Blender/SEUT Setup]]**
+* **[[Guide: SCPracticeAI]]**
 
 
