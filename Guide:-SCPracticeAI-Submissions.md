@@ -36,7 +36,9 @@
 
 ### Advanced
 
-The above guide only uses the AI Flight and the AI Offensive block from Keen's Automatons Update, it can only point the grid and move it and lock on with WeaponCore weapons. Note the Limitations that WeaponCore has with these.
+The above guide only uses the AI Flight and the AI Offensive block from Keen's Automatons Update, it can only point the grid and move it and lock on with WeaponCore weapons. Note the limitations that WeaponCore has with these.
+
+https://github.com/Ash-LikeSnow/WeaponCore/wiki/Automaton-Update-Key-Notes
 
 If you want your AI ship to do something fancy like activate an afterburner, use a blink drive, etc. you'll need to use some combination of Timer Blocks or Event Controllers.
 
