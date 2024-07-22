@@ -34,7 +34,7 @@
 
 11. Grab the .sbc file that generates.
 
-12. Post it in the discord's Prefab Submission thread under sc-mod-dev-2024.
+12. Post it in the Discord's [Prefab Submission Thread](https://discord.com/channels/855480694137946153/1264814137343606835)
 
 ***
 
