@@ -13,7 +13,7 @@ ESSENTIAL Recommended plugins:
 - Build Freedom
 - No Forced Camera Zoom
 - **Performance Improvements** (Huge)
-- Scrollable FOV
+- Zoom
 - Instant Exit
 
 
@@ -23,6 +23,7 @@ Recommended PluginLoader Mods:
 - Flight Vector
 
 NOT recommended plugins
+- ScrollableFov - Zoom is the same, but lets you rebind it 
 - SlowMo - breaks particles
 - Accelerometer - spams log with nullreferenceexception
 - toolbar saver - does weird things to blueprints that causes crashes
