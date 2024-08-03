@@ -20,5 +20,6 @@
 * **[[Environment Setup]]**
 * **[[Blender/SEUT Setup]]**
 * **[[Guide: SCPracticeAI Submissions]]**
+* **[[Guide: Finding Crashes]]**
 
 
