@@ -19,7 +19,10 @@
 * **[[Contribution Guide]]**
 * **[[Environment Setup]]**
 * **[[Blender/SEUT Setup]]**
+
+
+## **Documentation**
+* **[[Guide: Spectator Camera]]**
 * **[[Guide: SCPracticeAI Submissions]]**
 * **[[Guide: Finding Crashes]]**
-
 
