@@ -8,6 +8,7 @@
 * **[[Important Keybindings]]**
 * **[[Important Commands]]**
 * **[[Settings/Client Plugins]]**
+* **[[System Requirements]]**
 
 
 ## **Other Links**
