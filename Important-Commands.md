@@ -1,8 +1,10 @@
 **Standalone Universal GameMode Architecture (SUGMA)™**
 
-``/sc start`` - start the match
+``/sc start {gamemode}`` - start the match
 
 ``/sc end`` - end the match and select a winner
+
+``/sc shields`` - recharge all shields in the world
 
 
 **AdvancedBlockSwapper**
