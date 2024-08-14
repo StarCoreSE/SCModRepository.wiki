@@ -11,6 +11,13 @@
 
 ``/bs Subtype1 Subtype2`` - swap Subtype1 block with Subtype2
 
+**Block Culling**
+``/bcenable`` - enables Block Culling (persistent)
+
+``/bcdisable`` - disables Block Culling (persistent)
+
+``/bcdebug`` - starts a blockculling debug log in your client's storage directory
+
 **Modular Assemblies**
 
 ``!md help`` - show all commands
