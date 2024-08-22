@@ -1,5 +1,11 @@
 [SCPracticeAI](https://github.com/StarCoreSE/SCModRepository/tree/main/Utility%20Mods/Stable/SCPracticeAI) is a mod that lets us spawn ships (prefabs) to fight against. These ships need some minimal setup with Keen Automaton blocks in order to be given their AI.
 
+***
+WARNINGS
+- do not have FocusFire on your grid's turrets, Keen Automaton AI blocks don't actually lock on
+***
+
+
 1. Load your [StarCore build world](https://steamcommunity.com/sharedfiles/filedetails/?id=3075947841) in Offline Singleplayer.
 
 <img src="https://github.com/user-attachments/assets/960e7d1d-9b28-4bc0-a0a7-385d859cdf5a" alt="image" width="500">
