@@ -28,3 +28,15 @@ Connects [Fusion Accelerator] loops to the [Fusion System].
 Terminates [Fusion Accelerators] in a loop, and connects to [Fusion Pipes].
 Longer loops produce and store extra [Fusion Power].
 ```
+### Fusion Reactor
+![Caster_Reactor](https://github.com/user-attachments/assets/c572748b-b2f4-4a8c-846d-1be90cd24bff)
+```
+Generates electricity from [Fusion Power].
+Produces more electricity with a higher input ratio, but becomes less efficient.
+```
+### Fusion Thruster
+![Caster_FocusLens](https://github.com/user-attachments/assets/9706a0ea-7f83-491c-be83-a3838800ad83)
+```
+Generates thrust from [Fusion Power].
+Produces more thrust with a higher input ratio, but becomes less efficient.
+```
