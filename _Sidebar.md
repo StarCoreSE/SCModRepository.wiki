@@ -27,4 +27,4 @@
 * **[[Guide: SCPracticeAI Submissions]]**
 * **[[Guide: Finding Crashes]]**
 * **[[Guide: Modular Fusion System]]**
-
+* **[[Guide: BotCore Commands]]**
