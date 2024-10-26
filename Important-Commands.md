@@ -6,6 +6,8 @@
 
 ``/sc shields`` - recharge all shields in the world
 
+``/sc auto`` - balance players & their ships between teams
+
 
 **AdvancedBlockSwapper**
 
@@ -33,15 +35,6 @@
 **WCRadar**
 
 ``/radar hide`` toggle off the HUD radar (lines from your ship, boxes around targets) 
-
-
-**PickMe Revengeance**
-
-[Everyone should be on the NEU team]
-
-``/setup`` Set up a PickMe™
-
-``/auto`` Start the PickMe™ 
 
 
 **MultiplayerPredictionSwitcher**
