@@ -19,7 +19,6 @@ ESSENTIAL Recommended plugins:
 
 Recommended PluginLoader Mods:
 - MultiplayerPredictionSwitcher
-- Block Culling (YMMV)
 - Flight Vector
 
 NOT recommended plugins
