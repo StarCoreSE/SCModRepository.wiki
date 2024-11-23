@@ -46,11 +46,11 @@
 
 **SCPracticeAI**
 
-``/spawntarget`` spawn a test grid to shoot
+``/spawntarget [prefab name]`` spawn a test grid to shoot
 
-``/spawnbattle`` spawn random AI on the red or blue team that will shoot each other.
+``/spawnbattle [number]`` spawn random AI on the red or blue team that will shoot each other.
 
-``/spawnblueteam`` and ``/spawnredteam`` spawn some AI on respective teams
+``/spawnblueteam [number]`` and ``/spawnredteam [number]`` spawn some AI on respective teams
 
 **SCEntityCover**
 
