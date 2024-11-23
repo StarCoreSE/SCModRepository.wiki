@@ -8,6 +8,9 @@
 
 ``/sc auto`` - balance players & their ships between teams
 
+``/sc pause`` stops all grids on the server.
+
+``/sc clearboard`` deletes all player grids on the server, ends the match, and returns players to the respawn screen.
 
 **AdvancedBlockSwapper**
 
