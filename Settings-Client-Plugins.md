@@ -26,3 +26,10 @@ NOT recommended plugins
 - SlowMo - breaks particles
 - Accelerometer - spams log with nullreferenceexception
 - toolbar saver - does weird things to blueprints that causes crashes
+
+
+Steam Launch Option
+
+(change the url path to your installation)
+
+`O:\SteamLibrary\steamapps\common\SpaceEngineers\Bin64\SpaceEngineersLauncher.exe -skipintro -nosplash %command%`
