@@ -32,7 +32,7 @@
 
 ``/coordwriter start`` - begin recording coordinates of grids
 
-``/coordwriter stop`` - start
+``/coordwriter stop`` - stops coordinate recording and outputs to the server's world storage 
 
 
 **WCRadar**
