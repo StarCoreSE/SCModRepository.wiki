@@ -1,5 +1,5 @@
 
-### prerequsites:
+### Prerequsites:
 - (extremely recommended) github Desktop, GitExtentions, or something similar
 - knowing the layout of SE mod files
 - enough space to download the entire git repo (~5gb)?
@@ -17,5 +17,7 @@
 - Make your edits and throw it back in the repository folder. you can use the ``.bat file`` included in the repository to link your local Space Engineers mods with the ones in the repository.
 
 ### Step 5:
-- Submit a pull request so that the branch can be merged into the SCModRepository/master one.
+- Submit a pull request so that the branch can be merged into the SCModRepository/Main one.
+- You can merge your PR yourself if you're confident, or ask for review. Once merged, the development version of the mod will automatically be updated.
 
+Note - the `Main` branch is for the ModDev world, and `Stable` is for the primary combat and build worlds. `Stable` pushes are done in bulk after Test Tournaments.
